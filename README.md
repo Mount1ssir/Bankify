@@ -79,17 +79,18 @@ cd Bankify---Application-Web-de-Gestion-des-D-penses
    ```bash
    npm install
    ```
-4. Create `backend/.env` with a private `JWT_SECRET` and, if needed, a `MONGO_URI` for your local development database. From the `backend` directory, start the Express server:
-   ```bash
-   node server.js
-   ```
-   *You should see a console message confirming the server is on port 5000 and MongoDB is connected.*
+4. Create `backend/.env`. Set `PORT=3000` because the checked-in frontend calls `http://localhost:3000/api`. Set a private `JWT_SECRET` and, if needed, a `MONGO_URI` for your local database.
+5. From `backend/`, run `node server.js` and check the console for the MongoDB connection.
 
-### 2. Launch the Frontend
-1. Keep the terminal running in the background.
-2. Navigate to the `Root` folder.
-3. Open `Index.html` in your web browser (you can double-click the file, or use the VS Code "Live Server" extension for a better experience).
-4. Create an account and start tracking your finances!
+### 2. Launch the frontend
+
+In a second terminal at the repository root, run:
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1 --directory Root
+```
+
+Open http://localhost:8000/Index.html, register an account, and add a transaction. The capital `I` in `Index.html` matters on Linux.
 
 ---
 
