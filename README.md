@@ -60,7 +60,14 @@ project/
 
 ## 🚀 Setup & Installation
 
-To run this project locally on your machine, you need **Node.js** and **MongoDB Community Server** installed.
+To run this project locally on your machine, you need **Node.js 22** and **MongoDB Community Server** installed.
+
+### Clone the project
+
+```sh
+git clone https://github.com/Mount1ssir/Bankify---Application-Web-de-Gestion-des-D-penses.git
+cd Bankify---Application-Web-de-Gestion-des-D-penses
+```
 
 ### 1. Start the Database & Server
 1. Ensure your local MongoDB instance is running (usually runs on port `27017`).
@@ -72,7 +79,7 @@ To run this project locally on your machine, you need **Node.js** and **MongoDB 
    ```bash
    npm install
    ```
-4. Start the Express server:
+4. Create `backend/.env` with a private `JWT_SECRET` and, if needed, a `MONGO_URI` for your local development database. From the `backend` directory, start the Express server:
    ```bash
    node server.js
    ```
@@ -81,7 +88,7 @@ To run this project locally on your machine, you need **Node.js** and **MongoDB 
 ### 2. Launch the Frontend
 1. Keep the terminal running in the background.
 2. Navigate to the `Root` folder.
-3. Open `index.html` in your web browser (you can double-click the file, or use the VS Code "Live Server" extension for a better experience).
+3. Open `Index.html` in your web browser (you can double-click the file, or use the VS Code "Live Server" extension for a better experience).
 4. Create an account and start tracking your finances!
 
 ---
